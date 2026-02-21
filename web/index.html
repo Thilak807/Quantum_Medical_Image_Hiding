@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quantum Medical Image Hiding - Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Quantum Medical Image Hiding</h1>
+        <p>Upload your images and view results for Steganography and Watermarking.</p>
+        <form id="uploadForm" enctype="multipart/form-data">
+            <label>Cover Image (JPG/PNG): <input type="file" name="cover" accept="image/*" required></label><br>
+            <label>Secret Image (JPG/PNG): <input type="file" name="secret" accept="image/*" required></label><br>
+            <label>Watermark Image (JPG/PNG): <input type="file" name="watermark" accept="image/*" required></label><br>
+            <button type="submit">Run Quantum Hiding</button>
+        </form>
+        <div id="results" style="display:none;">
+            <h2>Results</h2>
+            <div class="images">
+                <div><h3>Stego Image</h3><img id="stegoImg" src="" alt="Stego"></div>
+                <div><h3>Extracted Secret</h3><img id="secretImg" src="" alt="Extracted Secret"></div>
+                <div><h3>Watermarked Image</h3><img id="watermarkedImg" src="" alt="Watermarked"></div>
+                <div><h3>Extracted Watermark</h3><img id="watermarkImg" src="" alt="Extracted Watermark"></div>
+            </div>
+            <div class="metrics">
+                <h3>Metrics</h3>
+                <ul>
+                    <li id="psnrStego"></li>
+                    <li id="psnrWatermark"></li>
+                    <li id="capacity"></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
